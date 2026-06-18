@@ -1,0 +1,77 @@
+/* Section Titles */
+.menu h2{
+    text-align:center;
+    font-size:45px;
+    color:#ff9800;
+    margin-bottom:40px;
+    text-transform:uppercase;
+}
+
+/* Cards Container */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+/* Menu Cards */
+.card{
+    background:#1e1e1e;
+    width:300px;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+    box-shadow:0 0 15px rgba(255,152,0,0.2);
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,152,0,0.5);
+}
+
+/* Card Images */
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+/* Food Names */
+.card h3{
+    margin-top:15px;
+    font-size:24px;
+    color:white;
+}
+
+/* Prices */
+.card p{
+    margin:10px 0;
+    color:#ff9800;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* Buy Button */
+.card button{
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.card button:hover{
+    background:#ff7700;
+    transform:scale(1.05);
+}
+
+/* Section Spacing */
+.menu{
+    padding:80px 8%;
+}
